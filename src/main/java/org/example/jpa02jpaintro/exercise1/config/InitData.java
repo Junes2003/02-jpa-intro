@@ -1,11 +1,11 @@
-package org.example.jpa02jpaintro.config;
+package org.example.jpa02jpaintro.exercise1.config;
 
-import org.example.jpa02jpaintro.model.Customer;
-import org.example.jpa02jpaintro.repository.CustomerRepository;
+import org.example.jpa02jpaintro.exercise1.model.Customer;
+import org.example.jpa02jpaintro.exercise1.repository.CustomerRepository;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
-@Component
+@Component ("initDataexercise1")
 public class InitData implements CommandLineRunner {
 
     private final CustomerRepository customerRepository;

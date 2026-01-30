@@ -1,7 +1,7 @@
-package org.example.jpa02jpaintro.Controller;
+package org.example.jpa02jpaintro.exercise1.Controller;
 
-import org.example.jpa02jpaintro.model.Customer;
-import org.example.jpa02jpaintro.repository.CustomerRepository;
+import org.example.jpa02jpaintro.exercise1.model.Customer;
+import org.example.jpa02jpaintro.exercise1.repository.CustomerRepository;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 

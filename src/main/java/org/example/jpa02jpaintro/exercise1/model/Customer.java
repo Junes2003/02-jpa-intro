@@ -1,4 +1,4 @@
-package org.example.jpa02jpaintro.model;
+package org.example.jpa02jpaintro.exercise1.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
